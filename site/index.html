@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore eight public NASA OSDR plant catalogue records with an original bibliographic theme index and transparent set overlap.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/orbital-herbarium-index/">
+<link rel="stylesheet" href="./style.css?v=91ade04955de">
+<link rel="icon" href="./herbarium.svg?v=6eaaf08b695f" type="image/svg+xml">
+<title>Orbital Herbarium Index | Catalogue fieldnotes</title>
+</head>
+<body>
+<a href="#index-title" class="skip">Skip to the index</a>
+<header class="mast"><span class="seal">OH<span>i</span></span><span>Catalogue fieldnotes / volume 01</span><span>Independent study index</span></header>
+<main>
+<section class="hero">
+<div><p class="kicker">Eight records · five reading themes</p><h1>Orbital<br>Herbarium<br><i>Index.</i></h1><p>A small bibliographic fieldbook connecting publicly indexed plant-study records to five locally curated reading themes. Explore the relationships, not experimental findings.</p></div>
+<img src="./herbarium.svg?v=6eaaf08b695f" alt="Original illustrative botanical folio with abstract leaves, roots and orbital registration marks">
+</section>
+<section class="notice"><strong>Reading note</strong><p>Public NASA OSDR record identifiers, initial release dates and plant subjects are factual metadata. Labels and reading themes are authored here, not NASA classification. This is not a biology-results engine, research recommendation or experiment guide.</p></section>
+<p id="loading" role="status">Opening the local index…</p>
+<section id="load-error" hidden><p>Index unavailable or invalid.</p><button id="retry">Retry</button></section>
+<section id="lab" hidden>
+<section class="controls" aria-labelledby="index-title">
+<div><p class="kicker">01 / locate records</p><h2 id="index-title" tabindex="-1">Find a reading thread.</h2></div>
+<div class="filters"><label>Search catalogue<input id="query" type="search" maxlength="80" placeholder="e.g. OSD-314 or lettuce" autocomplete="off"></label>
+<label>Plant category<select id="plant"></select></label>
+<label>Curated reading theme<select id="theme"></select></label><button id="clear" class="subtle">Clear filters</button></div>
+<p id="filter-error" role="alert" hidden></p>
+<p id="count" role="status" aria-live="polite"></p>
+</section>
+<section class="atlas">
+<div class="map-wrap">
+<p class="kicker">02 / relationship plate</p><h2>Catalogue links.</h2>
+<p class="small">Each thread connects one visible record to one locally assigned theme. Select a record in the index to emphasize its links. All theme totals follow the current search.</p>
+<svg id="graph" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visible records and curated theme connections"></svg>
+<div id="graph-totals" class="theme-totals"></div>
+<p id="graph-count" class="small"></p>
+</div>
+<aside class="detail" aria-label="Selected record">
+<p class="kicker">03 / accession slip</p><h2 id="detail-title">Record</h2><div id="detail-content"></div>
+</aside>
+</section>
+<section class="index">
+<div><p class="kicker">04 / text equivalent</p><h2>Accession ledger.</h2></div>
+<p class="small">Every visible record lists its ID, release date, plant subject, locally curated themes and official record link. This is the textual equivalent of the graph.</p>
+<p id="empty" hidden>No catalogue records match. Clear filters or try another search.</p>
+<div id="records"></div>
+</section>
+<section class="compare">
+<div><p class="kicker">05 / compare two accession slips</p><h2>Overlap of reading themes.</h2><p>Comparison uses the full eight-record index, independent of the current search. It measures only our curated tag sets, not scientific similarity.</p></div>
+<div class="selectors"><label>Left record<select id="left"></select></label><label>Right record<select id="right"></select></label><button id="swap">Swap records</button></div>
+<div class="compare-receipt"><div><span id="jaccard" class="score">—</span><strong>Jaccard index</strong><p id="ratio"></p></div><div><p><b>Shared:</b> <span id="shared"></span></p><p><b>Left only:</b> <span id="left-only"></span></p><p><b>Right only:</b> <span id="right-only"></span></p><p><b>Union:</b> <span id="union"></span></p></div></div>
+<p id="compare-live" role="status" aria-live="polite"></p>
+</section>
+<section class="provenance"><p class="kicker">06 / source limits</p><h2>A reading aid, not a literature review.</h2><p>Eight chosen records are not comprehensive and related lettuce records must not be counted as independent experimental evidence. Release date is repository Initial Release Date, not experiment date or paper date. No abstracts, raw data, methods, scientific conclusions, people or recommendations are bundled. Official links leave this local index when selected. Conceptual inspiration: <a href="https://www.spaceappschallenge.org/2025/challenges/build-a-space-biology-knowledge-engine/">NASA Space Apps 2025 · Build a Space Biology Knowledge Engine</a>; no affiliation, entry, award or AI claims.</p></section>
+</section>
+</main>
+<footer>Orbital Herbarium Index · locality-first bibliographic fieldbook · no uploads, accounts, tracking or storage</footer>
+<script type="module" src="./app.mjs?v=c6a988060c62"></script>
+</body>
+</html>
