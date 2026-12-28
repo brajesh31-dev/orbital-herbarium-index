@@ -1,0 +1,11 @@
+# Accessible bibliographic browsing
+
+The application preserves a native keyboard path: skip to the index, type into the search input, use plant and theme selects, activate Clear filters, select a record ID, choose both comparison records and activate Swap. All fields have visible labels; native buttons remain focusable and a contrasting outline appears on focus. The selected ID button uses aria-pressed. Its focus is restored after the table and graph rerender on selection.
+
+The graph is a visual relationship plate. It has a programmatic label reporting actual record and link counts; colored emphasis is supplementary. A native table with explicit column headings is the textual equivalent of all visible graph links: each row lists ID, label and release, plant subject, all curated tags and official source link. The accession slip repeats selected record associations. Numeric theme totals and the visible link count accompany the graph. At narrow widths the table rows are visually stacked with semantic table/row/cell roles retained and the heading row visually concealed without using display:none.
+
+A live region reports the current visible record count. If filtering excludes the selected record, detail changes to the first visible one; a no-match state has a clear message and no selection. The five theme totals and graph reflect the empty subset rather than stale results. Comparison always remains independent of filters, with a textual note explaining that scope. Jaccard value, exact numerator/denominator and shared/one-sided/union tag text avoid requiring visual inspection.
+
+The layout uses wide multi-column sections, then stacked fields and table records at narrower widths. SVG scales down rather than creating a horizontal table scroll. At very narrow width the native text table is the intended alternative to small graph labels. Reduced-motion preference disables transitions. The prepared browser fixture asserts actual 1280/768/390/320 CSS-pixel layouts, standard/reduced motion, keyboard record selection, keyboard Clear, real edge IDs, exact metrics, empty state, recovery and no document overflow.
+
+No exhaustive screen-reader, forced-colors, zoom, contrast or accessibility compliance certification is claimed. Report an issue with actual viewport, browser/assistive technology and public accession IDs only, without personal data.
