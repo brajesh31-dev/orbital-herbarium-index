@@ -1,0 +1,17 @@
+name: Interface issue
+description: Report a reproducible graph, selection, filter, layout or accessibility defect.
+title: "[Interface]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Public accession IDs and steps
+      description: No private records, contact information or raw data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, browser and viewport
+    validations:
+      required: true
