@@ -1,0 +1,17 @@
+name: Metadata or index discrepancy
+description: Report an incorrect factual field, link, curated edge or set metric.
+title: "[Index]: "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official public OSD accession link and field heading, or independent tag expectation
+      description: No scientific findings, files, personal data or procedures.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual index result
+    validations:
+      required: true
