@@ -1,0 +1,12 @@
+{
+  "records": [
+    {"id":"OSD-59","label":"Mizuna flight record","release":"2014-05-12","plant":"Mizuna (Brassica rapa)","plantKey":"mizuna","tags":["foliage"]},
+    {"id":"OSD-267","label":"Lettuce catalogue record · VEG-01A","release":"2020-02-21","plant":"Lettuce (Lactuca sativa), plant subject","plantKey":"lettuce","tags":["foliage"]},
+    {"id":"OSD-269","label":"Lettuce catalogue record · VEG-03A","release":"2020-02-21","plant":"Lettuce (Lactuca sativa), plant subject","plantKey":"lettuce","tags":["foliage"]},
+    {"id":"OSD-301","label":"Salad rocket seed record","release":"2020-04-30","plant":"Salad rocket (OSDR: Eruca vesicaria)","plantKey":"rocket","tags":["early"]},
+    {"id":"OSD-314","label":"Arabidopsis seedling light and gravity record","release":"2021-01-20","plant":"Arabidopsis thaliana","plantKey":"arabidopsis","tags":["early","light","gravity"]},
+    {"id":"OSD-375","label":"Grass seedling root and shoot record","release":"2021-05-20","plant":"Brachypodium distachyon","plantKey":"grass","tags":["early","root-shoot"]},
+    {"id":"OSD-622","label":"Dwarf wheat leaf-form record","release":"2023-12-12","plant":"Wheat (Triticum aestivum)","plantKey":"wheat","tags":["foliage","gravity"]},
+    {"id":"OSD-655","label":"Mizuna crop and light topic record","release":"2025-12-22","plant":"Mizuna mustard, plant subject","plantKey":"mizuna","tags":["foliage","light"]}
+  ]
+}
