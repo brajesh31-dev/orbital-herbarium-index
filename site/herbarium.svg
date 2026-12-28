@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 530" role="img" aria-labelledby="title">
+<title id="title">Abstract botanical specimen on a linen orbital folio</title>
+<rect x="107" y="24" width="425" height="480" rx="3" fill="#efe1bc" stroke="#a08e66"/>
+<path d="M124 52h391M124 477h391" stroke="#b1a181" stroke-dasharray="5 7" fill="none"/>
+<g stroke="#74816a" fill="none" opacity=".65"><ellipse cx="321" cy="264" rx="184" ry="136" transform="rotate(-26 321 264)"/><ellipse cx="321" cy="264" rx="184" ry="136" transform="rotate(30 321 264)"/><path d="M321 68v389M143 264h357" stroke-dasharray="4 8"/></g>
+<g fill="#507351" stroke="#263f2b" stroke-width="2">
+<path d="M315 336C269 291 180 270 177 181c73-3 134 42 138 155z"/>
+<path d="M316 313C319 203 377 134 457 120c28 93-26 173-141 193z"/>
+<path d="M315 252C279 198 250 161 274 107c64 7 90 67 41 145z"/>
+<path d="M315 357c40-72 110-94 160-59-21 68-88 94-160 59z"/>
+</g>
+<g fill="none" stroke="#d6d6aa" stroke-width="2.5"><path d="M316 336L193 195M316 314L444 135M315 250L276 120M316 357L462 305"/><path d="M276 285l-17-52m-8 29-51-10M370 237l-2-47m27 19 35-4M310 188l-27-18M368 337l15-29m9 16 40 3"/></g>
+<g fill="none" stroke="#654b32" stroke-width="3"><path d="M316 237c7 68-3 100 2 174m0-47-54 47m54-35 47 47m-47-16-19 36m20-32 22 32m-57-44-19 25m97-11 12 26"/></g>
+<g fill="#c46b37" stroke="#7c462d"><circle cx="136" cy="265" r="6"/><circle cx="462" cy="150" r="6"/><circle cx="486" cy="354" r="6"/></g>
+<g font-family="Georgia,serif" font-size="15" fill="#314a36"><text x="129" y="44">FOLIO / 001</text><text x="391" y="494">CURATED LINKS</text><text x="129" y="494">ILLUSTRATION</text></g>
+<path d="M76 24h50m-25-25v50M516 503h50m-25-25v50" stroke="#c46b37" stroke-width="2"/>
+</svg>
