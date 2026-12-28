@@ -49,6 +49,14 @@ All labels below are independently paraphrased reading labels, not verbatim stud
 
 The source catalogue is small by design and fixed, not a live search of NASA. The [NASA OSDR overview](https://science.nasa.gov/biological-physical/data/osdr/) and [OSDR terms](https://science.nasa.gov/reference/osdr-help-terms-and-conditions/) provide context for the public repository. Public availability of factual metadata does not grant blanket permission to redistribute experimental or expressive materials; none are included.
 
+## Verified source preview
+
+The [live index](https://brajesh31-dev.github.io/orbital-herbarium-index/) was verified at exact [source baseline 2d39f9b](https://github.com/brajesh31-dev/orbital-herbarium-index/commit/2d39f9b069b7ebcb96c3fca302ed0a1d7671b89f). [Pages run 52361441983](https://github.com/brajesh31-dev/orbital-herbarium-index/actions/runs/52361441983) and [CodeQL run 52361441966](https://github.com/brajesh31-dev/orbital-herbarium-index/actions/runs/52361441966) passed. The hosted verify job includes native model/static tests and the eight actual browser journeys. Fifteen direct public route and versioned-asset checks eventually matched exact bytes, including three transient timeouts retried once successfully. The custom unknown-route HTTP 404 matched its expected bytes.
+
+Actual live interaction confirmed eight visible records and thirteen curated edges at baseline. OSD-314 and OSD-622 shared one of four union tags (Jaccard 0.25). Lettuce filtering showed two records, two edges and selected OSD-267; comparing OSD-267 and OSD-269 showed shared one, union one, Jaccard 1.00. Clearing restored 8/13. Searching light returned exactly OSD-314 and OSD-655 with five edges, then clearing again restored 8/13. These are measured interface states of the fixed authored reading index, not experimental observations or scientific similarity.
+
+The recorded security review showed zero open CodeQL, malware, Dependabot and secret-scanning alerts. See [testing and verification](docs/TESTING.md) for the exact scope. This does not establish comprehensive security, scientific accuracy outside the bibliographic fields or a research recommendation.
+
 ## Architecture and context
 
 ```text
